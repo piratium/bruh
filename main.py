@@ -15,3 +15,6 @@ async def all_comments(limit: int = 10, page: int = 1):
 @app.get("/comments/{comment_id}")
 async def get_comment(comment_id: int) -> dict:
     return {"comment": comment_id}
+
+
+#123
